@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glamour Cosmetics - Premium Beauty Products</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Main Site View -->
+    <div id="mainSite">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <i class="fas fa-gem"></i>
+                    <span>Glamour Cosmetics</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#" id="adminToggle" class="admin-link" style="display: none;"><i class="fas fa-lock"></i> Admin</a></li>
+                </ul>
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Search products...">
+                    <i class="fas fa-search"></i>
+                </div>
+            </div>
+        </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Discover Your Natural Beauty</h1>
+            <p>Premium cosmetics for the modern woman</p>
+            <a href="#products" class="btn-primary">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Shop by Category</h2>
+            <div class="category-grid">
+                <div class="category-card" data-category="cream">
+                    <i class="fas fa-pump-soap"></i>
+                    <h3>Creams</h3>
+                </div>
+                <div class="category-card" data-category="makeup">
+                    <i class="fas fa-palette"></i>
+                    <h3>Makeup</h3>
+                </div>
+                <div class="category-card" data-category="skincare">
+                    <i class="fas fa-spa"></i>
+                    <h3>Skincare</h3>
+                </div>
+                <div class="category-card" data-category="fragrance">
+                    <i class="fas fa-spray-can"></i>
+                    <h3>Fragrance</h3>
+                </div>
+                <div class="category-card" data-category="haircare">
+                    <i class="fas fa-cut"></i>
+                    <h3>Hair Care</h3>
+                </div>
+                <div class="category-card" data-category="all">
+                    <i class="fas fa-th"></i>
+                    <h3>All Products</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2 class="section-title">Our Products</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="cream">Creams</button>
+                <button class="filter-btn" data-filter="makeup">Makeup</button>
+                <button class="filter-btn" data-filter="skincare">Skincare</button>
+                <button class="filter-btn" data-filter="fragrance">Fragrance</button>
+                <button class="filter-btn" data-filter="haircare">Hair Care</button>
+            </div>
+            <div id="productGrid" class="product-grid">
+                <!-- Products will be loaded here dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Premium Quality Cosmetics</h3>
+                    <p>We bring you the finest selection of cosmetic products from around the world. Our commitment to quality and customer satisfaction sets us apart.</p>
+                    <ul class="features">
+                        <li><i class="fas fa-check"></i> 100% Authentic Products</li>
+                        <li><i class="fas fa-check"></i> Cruelty-Free & Vegan Options</li>
+                        <li><i class="fas fa-check"></i> Fast & Secure Delivery</li>
+                        <li><i class="fas fa-check"></i> Expert Beauty Advice</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600" alt="Cosmetics">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>123 Beauty Street, Fashion District</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@glamourcosmetics.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Glamour Cosmetics</h3>
+                    <p>Your trusted source for premium beauty products.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Glamour Cosmetics. All rights reserved by RISLAN.</p>
+                <!-- Admin Access: Press Ctrl+Shift+A to reveal admin panel -->
+            </div>
+        </div>
+    </footer>
+
+        <!-- Product Modal -->
+        <div id="productModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <div class="modal-body">
+                    <img id="modalImage" src="" alt="">
+                    <div class="modal-info">
+                        <h2 id="modalName"></h2>
+                        <p id="modalCategory" class="modal-category"></p>
+                        <p id="modalDescription" class="modal-description"></p>
+                        <p id="modalPrice" class="modal-price"></p>
+                        <p id="modalStock" class="modal-stock"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Admin Panel View -->
+    <div id="adminPanel" style="display: none;">
+        <!-- Admin Navigation -->
+        <nav class="navbar admin-nav">
+            <div class="container">
+                <div class="logo">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Admin Panel</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#" id="backToSite"><i class="fas fa-home"></i> Back to Site</a></li>
+                    <li><a href="#" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Login Section -->
+        <section id="loginSection" class="admin-login">
+            <div class="login-container">
+                <div class="login-box">
+                    <i class="fas fa-lock"></i>
+                    <h2>Admin Login</h2>
+                    <form id="loginForm">
+                        <div class="form-group">
+                            <input type="text" id="username" placeholder="Username" required>
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="form-group">
+                            <input type="password" id="password" placeholder="Password" required>
+                            <i class="fas fa-key"></i>
+                        </div>
+                        <button type="submit" class="btn-primary">Login</button>
+                        <p class="login-hint">Default: admin / admin123</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Admin Dashboard -->
+        <section id="adminDashboard" class="admin-dashboard" style="display: none;">
+            <div class="container">
+                <h1 class="dashboard-title">Product Management</h1>
+                
+                <!-- Stats Cards -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <i class="fas fa-box"></i>
+                        <div>
+                            <h3 id="totalProducts">0</h3>
+                            <p>Total Products</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-pump-soap"></i>
+                        <div>
+                            <h3 id="totalCreams">0</h3>
+                            <p>Creams</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-palette"></i>
+                        <div>
+                            <h3 id="totalMakeup">0</h3>
+                            <p>Makeup</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-spa"></i>
+                        <div>
+                            <h3 id="totalSkincare">0</h3>
+                            <p>Skincare</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-spray-can"></i>
+                        <div>
+                            <h3 id="totalFragrance">0</h3>
+                            <p>Fragrance</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-cut"></i>
+                        <div>
+                            <h3 id="totalHaircare">0</h3>
+                            <p>Hair Care</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Add Product Form -->
+                <div class="admin-section">
+                    <h2><i class="fas fa-plus-circle"></i> Add New Product</h2>
+                    <form id="addProductForm" class="product-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Product Name</label>
+                                <input type="text" id="productName" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Category</label>
+                                <select id="productCategory" required>
+                                    <option value="cream">Cream</option>
+                                    <option value="makeup">Makeup</option>
+                                    <option value="skincare">Skincare</option>
+                                    <option value="fragrance">Fragrance</option>
+                                    <option value="haircare">Hair Care</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Price (LKR)</label>
+                                <input type="number" id="productPrice" step="0.01" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Stock Quantity</label>
+                                <input type="number" id="productStock" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Description</label>
+                            <textarea id="productDescription" rows="3" required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label>Image URL</label>
+                            <input type="url" id="productImage" placeholder="https://example.com/image.jpg" required>
+                        </div>
+                        <button type="submit" class="btn-primary">
+                            <i class="fas fa-plus"></i> Add Product
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Products List -->
+                <div class="admin-section">
+                    <h2><i class="fas fa-list"></i> Manage Products</h2>
+                    <div class="table-container">
+                        <table class="products-table">
+                            <thead>
+                                <tr>
+                                    <th>Image</th>
+                                    <th>Name</th>
+                                    <th>Category</th>
+                                    <th>Price</th>
+                                    <th>Stock</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="productsTableBody">
+                                <!-- Products will be loaded here -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Edit Modal -->
+        <div id="editModal" class="modal">
+            <div class="modal-content">
+                <span class="close" id="closeEditModal">&times;</span>
+                <h2><i class="fas fa-edit"></i> Edit Product</h2>
+                <form id="editProductForm" class="product-form">
+                    <input type="hidden" id="editProductId">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Product Name</label>
+                            <input type="text" id="editProductName" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Category</label>
+                            <select id="editProductCategory" required>
+                                <option value="cream">Cream</option>
+                                <option value="makeup">Makeup</option>
+                                <option value="skincare">Skincare</option>
+                                <option value="fragrance">Fragrance</option>
+                                <option value="haircare">Hair Care</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Price (LKR)</label>
+                            <input type="number" id="editProductPrice" step="0.01" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Stock Quantity</label>
+                            <input type="number" id="editProductStock" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Description</label>
+                        <textarea id="editProductDescription" rows="3" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>Image URL</label>
+                        <input type="url" id="editProductImage" required>
+                    </div>
+                    <button type="submit" class="btn-primary">
+                        <i class="fas fa-save"></i> Save Changes
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+// ========== ADMIN PANEL FUNCTIONALITY ==========
+
+// Admin credentials (in production, use proper authentication)
+const ADMIN_CREDENTIALS = {
+    username: 'admin',
+    password: 'admin123'
+};
+
+// Check if admin is logged in
+let isLoggedIn = sessionStorage.getItem('adminLoggedIn') === 'true';
+
+// Secret key combination to show admin link (Ctrl+Shift+A)
+let keySequence = [];
+document.addEventListener('keydown', function(e) {
+    if (e.ctrlKey && e.shiftKey && e.key === 'A') {
+        const adminLink = document.getElementById('adminToggle');
+        if (adminLink) {
+            adminLink.style.display = adminLink.style.display === 'none' ? 'block' : 'none';
+        }
+    }
+});
+
+// Toggle between main site and admin panel
+document.getElementById('adminToggle')?.addEventListener('click', function(e) {
+    e.preventDefault();
+    document.getElementById('mainSite').style.display = 'none';
+    document.getElementById('adminPanel').style.display = 'block';
+    updateAdminUI();
+});
+
+document.getElementById('backToSite')?.addEventListener('click', function(e) {
+    e.preventDefault();
+    document.getElementById('adminPanel').style.display = 'none';
+    document.getElementById('mainSite').style.display = 'block';
+});
+
+// Get products from localStorage
+function getProducts() {
+    return JSON.parse(localStorage.getItem('products')) || [];
+}
+
+// Format price in Sri Lankan Rupees
+function formatPrice(price) {
+    return 'Rs. ' + price.toLocaleString('en-LK', {
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2
+    });
+}
+
+// Save products to localStorage
+function saveProducts(products) {
+    localStorage.setItem('products', JSON.stringify(products));
+}
+
+// Generate unique ID
+function generateId() {
+    const products = getProducts();
+    return products.length > 0 ? Math.max(...products.map(p => p.id)) + 1 : 1;
+}
+
+// Show/hide sections based on login status
+function updateAdminUI() {
+    const loginSection = document.getElementById('loginSection');
+    const dashboardSection = document.getElementById('adminDashboard');
+    
+    if (isLoggedIn) {
+        loginSection.style.display = 'none';
+        dashboardSection.style.display = 'block';
+        loadDashboard();
+    } else {
+        loginSection.style.display = 'flex';
+        dashboardSection.style.display = 'none';
+    }
+}
+
+// Login handler
+document.getElementById('loginForm')?.addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    const username = document.getElementById('username').value;
+    const password = document.getElementById('password').value;
+    
+    if (username === ADMIN_CREDENTIALS.username && password === ADMIN_CREDENTIALS.password) {
+        isLoggedIn = true;
+        sessionStorage.setItem('adminLoggedIn', 'true');
+        updateAdminUI();
+    } else {
+        alert('Invalid credentials! Please try again.');
+    }
+});
+
+// Logout handler
+document.getElementById('logoutBtn')?.addEventListener('click', function(e) {
+    e.preventDefault();
+    isLoggedIn = false;
+    sessionStorage.removeItem('adminLoggedIn');
+    updateAdminUI();
+});
+
+// Load dashboard data
+function loadDashboard() {
+    const products = getProducts();
+    
+    // Update statistics
+    document.getElementById('totalProducts').textContent = products.length;
+    document.getElementById('totalCreams').textContent = 
+        products.filter(p => p.category === 'cream').length;
+    document.getElementById('totalMakeup').textContent = 
+        products.filter(p => p.category === 'makeup').length;
+    document.getElementById('totalSkincare').textContent = 
+        products.filter(p => p.category === 'skincare').length;
+    document.getElementById('totalFragrance').textContent = 
+        products.filter(p => p.category === 'fragrance').length;
+    document.getElementById('totalHaircare').textContent = 
+        products.filter(p => p.category === 'haircare').length;
+    
+    // Load products table
+    loadProductsTable();
+}
+
+// Load products table
+function loadProductsTable() {
+    const products = getProducts();
+    const tbody = document.getElementById('productsTableBody');
+    
+    if (products.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="6" style="text-align: center; padding: 2rem;">No products available. Add your first product!</td></tr>';
+        return;
+    }
+    
+    tbody.innerHTML = products.map(product => `
+        <tr>
+            <td><img src="${product.image}" alt="${product.name}" onerror="this.src='https://via.placeholder.com/60?text=No+Image'"></td>
+            <td>${product.name}</td>
+            <td><span style="text-transform: capitalize;">${product.category}</span></td>
+            <td>${formatPrice(product.price)}</td>
+            <td>${product.stock}</td>
+            <td>
+                <div class="action-buttons">
+                    <button class="btn-edit" onclick="editProduct(${product.id})">
+                        <i class="fas fa-edit"></i> Edit
+                    </button>
+                    <button class="btn-delete" onclick="deleteProduct(${product.id})">
+                        <i class="fas fa-trash"></i> Delete
+                    </button>
+                </div>
+            </td>
+        </tr>
+    `).join('');
+}
+
+// Add product
+document.getElementById('addProductForm')?.addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    const newProduct = {
+        id: generateId(),
+        name: document.getElementById('productName').value,
+        category: document.getElementById('productCategory').value,
+        price: parseFloat(document.getElementById('productPrice').value),
+        stock: parseInt(document.getElementById('productStock').value),
+        description: document.getElementById('productDescription').value,
+        image: document.getElementById('productImage').value
+    };
+    
+    const products = getProducts();
+    products.push(newProduct);
+    saveProducts(products);
+    
+    // Reset form
+    this.reset();
+    
+    // Reload dashboard
+    loadDashboard();
+    
+    alert('Product added successfully!');
+});
+
+// Edit product
+function editProduct(id) {
+    const products = getProducts();
+    const product = products.find(p => p.id === id);
+    
+    if (!product) return;
+    
+    // Fill edit form
+    document.getElementById('editProductId').value = product.id;
+    document.getElementById('editProductName').value = product.name;
+    document.getElementById('editProductCategory').value = product.category;
+    document.getElementById('editProductPrice').value = product.price;
+    document.getElementById('editProductStock').value = product.stock;
+    document.getElementById('editProductDescription').value = product.description;
+    document.getElementById('editProductImage').value = product.image;
+    
+    // Show modal
+    document.getElementById('editModal').style.display = 'block';
+}
+
+// Save edited product
+document.getElementById('editProductForm')?.addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    const id = parseInt(document.getElementById('editProductId').value);
+    const products = getProducts();
+    const index = products.findIndex(p => p.id === id);
+    
+    if (index !== -1) {
+        products[index] = {
+            id: id,
+            name: document.getElementById('editProductName').value,
+            category: document.getElementById('editProductCategory').value,
+            price: parseFloat(document.getElementById('editProductPrice').value),
+            stock: parseInt(document.getElementById('editProductStock').value),
+            description: document.getElementById('editProductDescription').value,
+            image: document.getElementById('editProductImage').value
+        };
+        
+        saveProducts(products);
+        loadDashboard();
+        
+        // Close modal
+        document.getElementById('editModal').style.display = 'none';
+        
+        alert('Product updated successfully!');
+    }
+});
+
+// Delete product
+function deleteProduct(id) {
+    if (!confirm('Are you sure you want to delete this product?')) return;
+    
+    const products = getProducts();
+    const filteredProducts = products.filter(p => p.id !== id);
+    saveProducts(filteredProducts);
+    
+    loadDashboard();
+    alert('Product deleted successfully!');
+}
+
+// Close edit modal
+document.getElementById('closeEditModal')?.addEventListener('click', function() {
+    document.getElementById('editModal').style.display = 'none';
+});
+
+// Close modal on outside click
+window.addEventListener('click', function(e) {
+    const editModal = document.getElementById('editModal');
+    if (e.target === editModal) {
+        editModal.style.display = 'none';
+    }
+});
+
+// Make functions globally available
+window.editProduct = editProduct;
+window.deleteProduct = deleteProduct;
+    </script>
+</body>
+</html>
